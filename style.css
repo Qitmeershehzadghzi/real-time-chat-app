@@ -1,0 +1,28 @@
+.lg{
+    display: block;
+    margin: auto;
+    width: 50px;
+    height: 50px;
+}
+/* body{
+    background-image: linear-gradient(rgb(92,100,221),purple);
+} */
+.container{
+  max-width: 955px;
+  background-color: red;
+  margin: auto;
+  height: 60vh;
+}.message{
+
+}
+.message.right{
+    background-color: blue;
+    width: 200px;
+    height: 50px;
+    margin-left: auto;
+}
+.message.left{
+    background-color: blue;
+    width: 200px;
+    height: 50px;
+}
